@@ -1,5 +1,8 @@
 package com.sh4man.companionchicken;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 import java.util.Random;
 
 public class Dictionary
@@ -140,6 +143,7 @@ public class Dictionary
             "I'm not on the menu",
             "Don't make me into nuggets"
     };
+    private static final Logger log = LogManager.getLogger(Dictionary.class);
 
     private static String getter(String[] array)
     {
