@@ -21,3 +21,7 @@ A simple Minecraft mod that adds a chicken companion named Boris to the game. He
 To run the code in a development environment, the following was used:
 
 - Java 8 (Eclipse Temurin 8)
+
+# Useful Links
+
+[Modrinth](https://modrinth.com/mod/companionchicken), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/companionchicken)
